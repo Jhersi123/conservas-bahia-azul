@@ -1,0 +1,22 @@
+{
+  "name": "conservas-bahia-azul",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "node --test pruebas/cotizador.test.js",
+    "build": "tailwindcss -i ./css/input.css -o ./css/tailwind.css --minify",
+    "dev": "tailwindcss -i ./css/input.css -o ./css/tailwind.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
