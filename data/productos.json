@@ -1,0 +1,126 @@
+
+[
+    {
+        "id": 1,
+        "nombre": "Filete de caballa en aceite",
+        "categoria": "aceite",
+        "presentacion": "170g",
+        "peso": "170 g",
+        "precio": 4.80,
+        "descripcion": "Filetes de caballa en aceite, ideales para ensaladas y comidas caseras.",
+        "imagen": "img/productos/caballa-aceite.webp"
+    },
+    {
+        "id": 2,
+        "nombre": "Jurel en aceite",
+        "categoria": "aceite",
+        "presentacion": "170g",
+        "peso": "170 g",
+        "precio": 4.20,
+        "descripcion": "Jurel en aceite en una práctica presentación individual.",
+        "imagen": "img/productos/jurel-aceite.webp"
+    },
+    {
+        "id": 3,
+        "nombre": "Atún en trozos en aceite",
+        "categoria": "aceite",
+        "presentacion": "170g",
+        "peso": "170 g",
+        "precio": 6.50,
+        "descripcion": "Trozos de atún en aceite para acompañar tus recetas favoritas.",
+        "imagen": "img/productos/atun-aceite.webp"
+    },
+    {
+        "id": 4,
+        "nombre": "Caballa en salsa de tomate",
+        "categoria": "salsa",
+        "presentacion": "170g",
+        "peso": "170 g",
+        "precio": 4.50,
+        "descripcion": "Caballa acompañada de una sabrosa salsa de tomate.",
+        "imagen": "img/productos/caballa-tomate.webp"
+    },
+    {
+        "id": 5,
+        "nombre": "Jurel en salsa picante",
+        "categoria": "salsa",
+        "presentacion": "170g",
+        "peso": "170 g",
+        "precio": 4.40,
+        "descripcion": "Una presentación de jurel con un toque picante.",
+        "imagen": "img/productos/jurel-picante.webp"
+    },
+    {
+        "id": 6,
+        "nombre": "Atún en salsa criolla",
+        "categoria": "salsa",
+        "presentacion": "170g",
+        "peso": "170 g",
+        "precio": 6.80,
+        "descripcion": "Atún en salsa inspirado en los sabores de la cocina peruana.",
+        "imagen": "img/productos/atun-criollo.webp"
+    },
+    {
+        "id": 7,
+        "nombre": "Caballa en aceite familiar",
+        "categoria": "familiar",
+        "presentacion": "400g",
+        "peso": "400 g",
+        "precio": 9.50,
+        "descripcion": "Presentación familiar de caballa en aceite.",
+        "imagen": "img/productos/caballa-familiar.webp"
+    },
+    {
+        "id": 8,
+        "nombre": "Jurel en tomate familiar",
+        "categoria": "familiar",
+        "presentacion": "400g",
+        "peso": "400 g",
+        "precio": 9.00,
+        "descripcion": "Jurel en salsa de tomate para compartir en familia.",
+        "imagen": "img/productos/jurel-familiar.webp"
+    },
+    {
+        "id": 9,
+        "nombre": "Atún en agua familiar",
+        "categoria": "familiar",
+        "presentacion": "400g",
+        "peso": "400 g",
+        "precio": 13.50,
+        "descripcion": "Atún en agua en una presentación de 400 gramos.",
+        "imagen": "img/productos/atun-familiar.webp"
+    },
+    {
+        "id": 10,
+        "nombre": "Caja de conservas en aceite",
+        "categoria": "mayorista",
+        "presentacion": "170g",
+        "peso": "48 latas de 170 g",
+        "unidades": 48,
+        "precio": 215.00,
+        "descripcion": "Caja mayorista para bodegas y distribuidores.",
+        "imagen": "img/productos/caja-aceite.webp"
+    },
+    {
+        "id": 11,
+        "nombre": "Caja de conservas en salsa",
+        "categoria": "mayorista",
+        "presentacion": "170g",
+        "peso": "48 latas de 170 g",
+        "unidades": 48,
+        "precio": 205.00,
+        "descripcion": "Caja comercial de conservas en salsa.",
+        "imagen": "img/productos/caja-salsa.webp"
+    },
+    {
+        "id": 12,
+        "nombre": "Caja de conservas familiares",
+        "categoria": "mayorista",
+        "presentacion": "400g",
+        "peso": "24 latas de 400 g",
+        "unidades": 24,
+        "precio": 215.00,
+        "descripcion": "Caja de presentaciones familiares para distribución.",
+        "imagen": "img/productos/caja-familiar.webp"
+    }
+]

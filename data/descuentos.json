@@ -1,0 +1,19 @@
+
+{
+    "moneda": "PEN",
+    "igv": 0.18,
+    "descuentos": [
+        {
+            "minimo": 0,
+            "porcentaje": 0
+        },
+        {
+            "minimo": 10,
+            "porcentaje": 0.05
+        },
+        {
+            "minimo": 25,
+            "porcentaje": 0.08
+        }
+    ]
+}
