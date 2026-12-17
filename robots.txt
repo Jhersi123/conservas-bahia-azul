@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jhersi123.github.io/conservas-bahia-azul/sitemap.xml
