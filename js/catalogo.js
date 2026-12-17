@@ -65,7 +65,27 @@ document.addEventListener("DOMContentLoaded", async () => {
             producto.peso
         );
 
-        visual.append(marca, informacion);
+        // BA-IMAGENES-SESION05
+        // Los datos JSON determinan el archivo, no el texto de la etiqueta de la imagen.
+        const foto = document.createElement("picture");
+        foto.className = "foto";
+        const fuente = document.createElement("source");
+        fuente.type = "image/webp";
+        const ruta = producto.imagen.replace(/\.webp$/i, "");
+        fuente.srcset = ruta + "-400.webp 400w, " + ruta + ".webp 500w";
+        fuente.sizes = "(min-width:1024px) 31vw, (min-width:768px) 46vw, 92vw";
+        const img = document.createElement("img");
+        img.src = ruta + ".jpg";
+        img.srcset = ruta + "-400.jpg 400w, " + ruta + ".jpg 500w";
+        img.sizes = fuente.sizes;
+        img.width = 500;
+        img.height = 500;
+        img.loading = "lazy";
+        img.decoding = "async";
+        img.alt = "Ilustración de referencia: " + producto.nombre + ", " + producto.peso;
+        img.addEventListener("error", () => visual.replaceChildren(marca, informacion), { once: true });
+        foto.append(fuente, img);
+        visual.append(foto);
 
         // Insertaremos las imágenes cuando estén disponibles.
         // Por ahora se muestra una presentación visual provisional.

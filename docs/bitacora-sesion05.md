@@ -1,0 +1,23 @@
+# Bitácora IA — sesión 05
+Fecha: 16/12/2026. Estudiante: Bernal Jhersi.
+
+Solicitud real del estudiante: “Continuemos con todas las páginas restantes y las imágenes.”
+Apoyo de ChatGPT: implementación de las cinco páginas restantes, componentes JS, validación y generación de recursos originales. Se preservaron los datos y lógica existentes. Se evitó presentar testimonios como reales, inventar certificaciones, número comercial o plazos de entrega. La verificación en el navegador del estudiante está pendiente.
+
+## Prompts de imagen (herramienta integrada de OpenAI)
+Se generaron cuatro composiciones originales. Los paneles de los catálogos y la galería se recortaron en recursos independientes; se optimizaron para web.
+
+### Portada
+Use case: ads-marketing. Asset type: website hero photography. Fictitious Peruvian seafood brand CONSERVAS BAHÍA AZUL. Premium photorealistic commercial product photography of three different cans of mackerel, tuna and jack mackerel arranged artfully on a dark ocean-blue studio surface, navy #0B4F6C, cream-gold #E8C07D, muted red #B23A32 packaging accents. Subtle warm light, clean luxury seafood advertising, with realistic silver lids; label text only “BAHÍA AZUL” clear and elegant, no claims or certifications. Wide landscape composition, entire group centered, no overlay text, no watermark.
+
+### Aceite y salsa
+Use case: product-mockup. Generate ONE contact sheet of exactly six independent photorealistic square product photographs in a perfectly aligned 3 column by 2 row edge-to-edge grid, no gutters, no borders, no headings, all cells same size and composition. Each photo contains ONE centered canned seafood product with realistic packaging, light cream seamless backdrop, generous space around tin. Fictitious brand label “BAHÍA AZUL”, consistent premium navy blue, sand gold and red palette. Exact row-major labels and designs: row 1 left “CABALLA EN ACEITE” navy gold 170g, center “JUREL EN ACEITE” navy gold 170g, right “ATÚN EN ACEITE” navy gold 170g; row 2 left “CABALLA EN TOMATE” red cream 170g, center “JUREL PICANTE” red cream 170g, right “ATÚN CRIOLLO” red cream 170g. Products fully contained in their cell, no overlap, no external branding, no badges, no caption outside packaging. Landscape canvas 3:2.
+
+### Familiar y mayorista
+Use case: product-mockup. Generate ONE contact sheet of exactly six independent photorealistic square product photos in perfectly aligned 3 column by 2 row edge-to-edge grid, equal cells, no gutters, no borders, no headings. Fictitious premium Peruvian seafood brand “BAHÍA AZUL”, consistent navy #0B4F6C, muted red #B23A32, gold #E8C07D, cream. Each cell has light neutral studio background and a centered isolated product fully contained. Row 1 left: large family-size 400 g canned “CABALLA EN ACEITE”, center: large 400 g “JUREL EN TOMATE”, right: large 400 g “ATÚN EN AGUA”. Row 2 left: wholesale brown cardboard carton with navy branded canned fish visible, center: wholesale cardboard carton with red branded canned fish visible, right: wholesale cardboard carton with larger family-size golden navy branded tins visible. No claims, certification or external brands. Landscape canvas 3:2.
+
+### Galería
+Use case: photorealistic-natural. ONE contact sheet of 8 independent documentary-style photographs with an exactly aligned 4 columns by 2 rows edge-to-edge grid, no gutters, no borders, no overlay text. Equal size rectangular images suitable for crop. Fictitious academic seafood cannery in Chimbote, Peru, inspired by local coast, images must look realistic but not claim a real facility. Row 1 left-to-right: Pacific fishing harbor with vessels and coastal hills; stainless steel seafood processing plant; automated metal can filling conveyor; gloved technician inspecting sealed tins at quality control. Row 2 left-to-right: clean mackerel processing line; tuna processing line; stacked cardboard seafood wholesale cartons ready to dispatch; fictional team in clean protective work uniforms hairnets in factory. Distinct visual for each panel, no logos, no labels or graphic decorations, natural cinematic light. Wide landscape canvas.
+
+## Revisión
+Se inspeccionaron los paneles para vincular cada producto con el nombre de su imagen y se recortaron según el orden de filas. Se conservan los nombres reales de productos en JSON y se identifica la etiqueta generada como ilustrativa. Las fotografías fueron comprimidas en WebP/JPG y se añadieron atributos alt y srcset. No se sustituyó el logotipo SVG creado por el estudiante; los empaques generados tienen una representación conceptual de la misma marca, no una copia exacta del SVG.

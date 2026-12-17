@@ -1,5 +1,632 @@
 
 /* =========================================
+   CONSERVAS BAHÍA AZUL
+   Autor: Bernal Jhersi
+   Proyecto final - Desarrollo Web I
+========================================= */
+
+:root {
+    --oceano: #0B4F6C;
+    --atun: #B23A32;
+    --arena: #E8C07D;
+    --hielo: #F1F7FA;
+    --profundo: #0D2230;
+    --blanco: #FFFFFF;
+    --gris: #506371;
+    --borde: #DCE5EA;
+    --fuente-titulo: 'Montserrat', sans-serif;
+    --fuente-texto: 'Open Sans', sans-serif;
+    --sombra: 0 12px 35px rgba(13, 34, 48, .08);
+    --radio: 18px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--hielo);
+    color: var(--profundo);
+    font-family: var(--fuente-texto);
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--fuente-titulo);
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 3px solid var(--atun);
+    outline-offset: 4px;
+}
+
+.contenedor {
+    width: min(92%, 1240px);
+    margin-inline: auto;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    padding: 12px 20px;
+    background: var(--profundo);
+    color: white;
+    z-index: 999;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Barra superior */
+
+.topbar {
+    background: var(--profundo);
+    color: white;
+    font-size: .75rem;
+}
+
+.topbar-inner {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding-block: 8px;
+}
+
+/* Navegación */
+
+.header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, .06);
+}
+
+.navegacion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 85px;
+    position: relative;
+    gap: 20px;
+}
+
+.marca img {
+    width: 205px;
+}
+
+.menu {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 20px;
+    box-shadow: var(--sombra);
+}
+
+.menu.activo {
+    display: flex;
+}
+
+.menu a {
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.menu a[aria-current="page"] {
+    color: var(--oceano);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.menu-toggle {
+    background: var(--oceano);
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    padding: 7px 13px;
+    font-size: 1.4rem;
+}
+
+/* Botones */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 23px;
+    border-radius: 9px;
+    font-size: .9rem;
+    font-weight: 700;
+    transition: background .2s, transform .2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: var(--atun);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #902B25;
+}
+
+.btn-outline {
+    border: 1px solid rgba(255, 255, 255, .65);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: rgba(255, 255, 255, .12);
+}
+
+.btn-gold {
+    background: var(--arena);
+    color: var(--profundo);
+}
+
+/* Portada */
+
+.hero {
+    background:
+        radial-gradient(circle at 85% 20%,
+        #167A99 0%, transparent 40%),
+        linear-gradient(120deg, #0D2230, #0B4F6C);
+    color: white;
+    padding: 65px 0;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: var(--arena);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4.8rem);
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin: 0 0 22px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--arena);
+}
+
+.hero-content p {
+    color: #E1EDF3;
+    max-width: 560px;
+    font-size: 1.05rem;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.hero-note {
+    margin-top: 25px;
+    color: #C7DEE8;
+    font-size: .85rem;
+}
+
+.hero-visual {
+    min-width: 0;
+}
+
+.hero-placeholder {
+    min-height: 320px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, .25);
+    background:
+        radial-gradient(circle, #176F8A, #0D2230);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-placeholder span {
+    color: var(--arena);
+    letter-spacing: 7px;
+    font-size: .9rem;
+}
+
+.hero-placeholder strong {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(1.8rem, 4vw, 3.5rem);
+}
+
+.hero-placeholder small {
+    color: #DCEAF0;
+}
+
+/* Beneficios */
+
+.beneficios {
+    background: white;
+    border-bottom: 1px solid var(--borde);
+}
+
+.beneficios-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-block: 28px;
+}
+
+.beneficios article {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.beneficio-icon {
+    background: var(--hielo);
+    color: var(--oceano);
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+}
+
+.beneficios h2 {
+    font-size: 1rem;
+    margin: 0;
+}
+
+.beneficios p {
+    font-size: .8rem;
+    color: var(--gris);
+    margin: 3px 0 0;
+}
+
+/* Secciones y tarjetas */
+
+.seccion {
+    padding: 70px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.subtitulo {
+    display: inline-block;
+    color: var(--oceano);
+    font-size: .75rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.section-heading h2,
+.calidad h2 {
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+    margin: 0 0 15px;
+}
+
+.section-heading p,
+.calidad p {
+    color: var(--gris);
+}
+
+.categorias-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.categoria-card {
+    background: white;
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform .25s, box-shadow .25s;
+}
+
+.categoria-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--sombra);
+}
+
+.categoria-visual {
+    min-height: 190px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+}
+
+.categoria-visual span {
+    font-size: 2.5rem;
+    opacity: .7;
+}
+
+.categoria-visual strong {
+    font-family: var(--fuente-titulo);
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+}
+
+.aceite {
+    background: linear-gradient(135deg, #0B4F6C, #176B83);
+}
+
+.salsa {
+    background: linear-gradient(135deg, #7C2925, #B23A32);
+}
+
+.familiar {
+    background: linear-gradient(135deg, #8A5A24, #B77A37);
+}
+
+.mayorista {
+    background: linear-gradient(135deg, #0D2230, #34586B);
+}
+
+.card-body {
+    padding: 23px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-body h3 {
+    font-size: 1.1rem;
+    margin: 0 0 10px;
+}
+
+.card-body p {
+    color: var(--gris);
+    font-size: .9rem;
+    margin-bottom: 18px;
+}
+
+.card-body a {
+    color: var(--oceano);
+    font-weight: 700;
+    font-size: .85rem;
+    margin-top: auto;
+}
+
+/* Calidad */
+
+.calidad {
+    background: white;
+}
+
+.calidad-grid {
+    display: grid;
+    gap: 40px;
+    align-items: center;
+}
+
+.calidad-visual {
+    min-height: 300px;
+    border-radius: var(--radio);
+    background: linear-gradient(140deg, #0B4F6C, #0D2230);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 35px;
+}
+
+.calidad-visual span {
+    color: var(--arena);
+    letter-spacing: 4px;
+}
+
+.calidad-visual strong {
+    font-size: 1.8rem;
+    font-family: var(--fuente-titulo);
+}
+
+.calidad .btn {
+    margin-top: 20px;
+}
+
+/* Banner mayorista */
+
+.banner-mayorista {
+    background: var(--profundo);
+    color: white;
+    border-radius: 24px;
+    padding: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.banner-mayorista h2 {
+    font-size: clamp(1.6rem, 4vw, 2.5rem);
+    margin-bottom: 12px;
+}
+
+.banner-mayorista p {
+    color: #D3E2EA;
+}
+
+/* Pie de página */
+
+.footer {
+    background: var(--profundo);
+    color: #D7E5ED;
+    padding: 50px 0 20px;
+}
+
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+.footer-grid > div {
+    flex: 1 1 200px;
+}
+
+.footer h2 {
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.footer p,
+.footer a {
+    font-size: .85rem;
+}
+
+.footer a {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, .15);
+}
+
+/* Diseño responsive */
+
+@media (min-width: 320px) {
+    .hero-actions .btn {
+        min-height: 46px;
+    }
+}
+
+@media (min-width: 768px) {
+    .categorias-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .beneficios-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .calidad-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    .menu-toggle {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        position: static;
+        background: transparent;
+        padding: 0;
+        box-shadow: none;
+        gap: 16px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1.1fr 1fr;
+    }
+
+    .hero {
+        padding: 100px 0;
+    }
+
+    .hero-placeholder {
+        min-height: 420px;
+    }
+
+    .categorias-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+
+/* =========================================
    CATÁLOGO Y PEDIDOS MAYORISTAS
 ========================================= */
 

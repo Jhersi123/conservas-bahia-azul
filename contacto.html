@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto mayorista | Conservas Bahía Azul</title>
+  <meta name="description" content="Simula una solicitud de pedido mayorista y consulta información referencial de Conservas Bahía Azul.">
+  <meta name="author" content="Bernal Jhersi">
+  <meta name="theme-color" content="#0B4F6C">
+  <meta property="og:title" content="Contacto mayorista | Conservas Bahía Azul">
+  <meta property="og:description" content="Simula una solicitud de pedido mayorista y consulta información referencial de Conservas Bahía Azul.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/componentes.js" defer></script>
+  <script src="js/validacion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="topbar"><div class="contenedor topbar-inner"><span>Chimbote, Áncash · Perú</span><span>Atención a bodegas y distribuidores</span></div></div>
+  <header class="header"><div class="contenedor navegacion">
+    <a class="marca" href="index.html"><img src="img/logo/logo.svg" width="220" height="62" alt="Conservas Bahía Azul - Inicio"></a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav class="menu" id="menu" aria-label="Navegación principal"><a href="index.html">Inicio</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="catalogo.html">Catálogo</a>
+<a href="galeria.html">Galería</a>
+<a href="testimonios.html">Testimonios</a>
+<a href="faq.html">FAQ</a>
+<a href="contacto.html" aria-current="page" class="btn btn-primary rounded-lg">Contacto</a></nav>
+  </div></header>
+  <main id="contenido">
+    <section class="page-hero"><div class="contenedor"><p class="etiqueta">CONSERVAS BAHÍA AZUL</p><h1>Contacto mayorista</h1><p>Selecciona tu producto y la cantidad de cajas para simular una solicitud.</p></div></section>
+    <section class="seccion"><div class="contenedor contacto-grid"><section class="formulario-panel rounded-xl shadow-sm"><h2>Solicitud mayorista</h2><p>Completa los campos obligatorios con datos ficticios. La solicitud es local y simulada.</p><form id="form-contacto" novalidate><div class="form-grid"><div class="campo"><label for="razon">Razón social</label><input id="razon" name="razon" type="text" required minlength="3" maxlength="120" aria-describedby="error-razon"><p class="error-campo" id="error-razon"></p></div><div class="campo"><label for="ruc">RUC</label><input id="ruc" name="ruc" type="text" inputmode="numeric" required pattern="[0-9]{11}" maxlength="11" aria-describedby="error-ruc"><small>11 dígitos; utiliza datos ficticios.</small><p class="error-campo" id="error-ruc"></p></div><div class="campo"><label for="persona">Persona de contacto</label><input id="persona" name="persona" type="text" required minlength="3" maxlength="100" aria-describedby="error-persona"><p class="error-campo" id="error-persona"></p></div><div class="campo"><label for="celular">Celular</label><input id="celular" name="celular" type="tel" inputmode="numeric" required pattern="9[0-9]{8}" maxlength="9" aria-describedby="error-celular"><small>9 dígitos, comienza con 9.</small><p class="error-campo" id="error-celular"></p></div><div class="campo"><label for="departamento">Departamento de entrega</label><select id="departamento" name="departamento" required aria-describedby="error-departamento"><option value="">Selecciona un departamento</option><option value="Amazonas">Amazonas</option><option value="Áncash">Áncash</option><option value="Apurímac">Apurímac</option><option value="Arequipa">Arequipa</option><option value="Ayacucho">Ayacucho</option><option value="Cajamarca">Cajamarca</option><option value="Callao">Callao</option><option value="Cusco">Cusco</option><option value="Huancavelica">Huancavelica</option><option value="Huánuco">Huánuco</option><option value="Ica">Ica</option><option value="Junín">Junín</option><option value="La Libertad">La Libertad</option><option value="Lambayeque">Lambayeque</option><option value="Lima">Lima</option><option value="Loreto">Loreto</option><option value="Madre de Dios">Madre de Dios</option><option value="Moquegua">Moquegua</option><option value="Pasco">Pasco</option><option value="Piura">Piura</option><option value="Puno">Puno</option><option value="San Martín">San Martín</option><option value="Tacna">Tacna</option><option value="Tumbes">Tumbes</option><option value="Ucayali">Ucayali</option></select><p class="error-campo" id="error-departamento"></p></div><div class="campo"><label for="producto">Producto de interés</label><select id="producto" name="producto" required aria-describedby="error-producto"><option value="">Selecciona una caja</option><option value="aceite">Caja de conservas en aceite (48 × 170 g)</option><option value="salsa">Caja de conservas en salsa (48 × 170 g)</option><option value="familiar">Caja de conservas familiares (24 × 400 g)</option></select><p class="error-campo" id="error-producto"></p></div><div class="campo"><label for="cajas">Cantidad de cajas</label><input id="cajas" name="cajas" type="number" min="1" max="10000" step="1" required aria-describedby="error-cajas"><p class="error-campo" id="error-cajas"></p></div><div class="campo"><label for="mensaje">Mensaje (opcional)</label><textarea name="mensaje" id="mensaje" rows="4" maxlength="500" aria-describedby="error-mensaje" placeholder="Detalles adicionales de la solicitud"></textarea><p class="error-campo" id="error-mensaje"></p></div></div><button type="submit" class="btn btn-primary">Simular envío de solicitud</button><p id="estado-formulario" role="status" class="estado-formulario" tabindex="-1"></p></form></section><aside class="contacto-panel"><h2>Atención comercial</h2><p><strong>Ubicación de referencia</strong><br>Chimbote, Áncash, Perú.</p><p>No existe una oficina comercial real ni un número de atención de Bahía Azul.</p><picture class="foto"><source type="image/webp" srcset="img/galeria/despacho-400.webp 400w, img/galeria/despacho.webp 435w" sizes="(min-width:1024px) 40vw, (min-width:768px) 48vw, 92vw"><img src="img/galeria/despacho.jpg" srcset="img/galeria/despacho-400.jpg 400w, img/galeria/despacho.jpg 435w" sizes="(min-width:1024px) 40vw, (min-width:768px) 48vw, 92vw" width="435" height="435" alt="Cajas de cartón apiladas para el despacho de conservas." loading=lazy decoding="async" ></picture><p class="pie-foto">Ilustración de referencia.</p><h3>Consulta por WhatsApp</h3><p>Demostración: abre WhatsApp con un mensaje genérico, sin destinatario predefinido ni datos del formulario.</p><a class="btn btn-gold" href="https://wa.me/?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20pedidos%20mayoristas%20de%20Bah%C3%ADa%20Azul%20%28proyecto%20acad%C3%A9mico%29." target="_blank" rel="noopener noreferrer">Abrir WhatsApp (nueva pestaña)</a><a class="btn btn-secondary" href="catalogo.html#mayorista">Calcular mi pedido</a></aside></div></section>
+  </main>
+  <footer class="footer"><div class="contenedor footer-grid">
+    <div><h2>Conservas Bahía Azul</h2><p>Del mar peruano a tu mesa.</p><p>Chimbote, Áncash, Perú.</p></div>
+    <div><h2>Explora</h2><a href="nosotros.html">Nosotros</a><a href="catalogo.html">Catálogo</a><a href="galeria.html">Galería</a><a href="testimonios.html">Testimonios</a></div>
+    <div><h2>Atención</h2><a href="faq.html">Preguntas frecuentes</a><a href="contacto.html">Contacto</a><a href="catalogo.html#mayorista">Pedido mayorista</a><a href="galeria.html#creditos">Créditos de imágenes</a></div>
+  </div><div class="contenedor footer-bottom"><p>© 2026 Conservas Bahía Azul.</p><p>Proyecto académico ficticio · Bernal Jhersi</p></div></footer>
+</body>
+</html>
