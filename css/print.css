@@ -1,0 +1,69 @@
+
+/* Impresión de cotización mayorista */
+
+@page {
+    size: A4;
+    margin: 20mm;
+}
+
+body {
+    background: white !important;
+    color: #000 !important;
+    font-family: Arial, sans-serif;
+}
+
+header,
+footer,
+.topbar,
+.skip-link,
+main > section:not(#mayorista),
+#mayorista .section-heading,
+.descuentos-grid,
+.panel-pedido,
+.acciones-cotizacion {
+    display: none !important;
+}
+
+#mayorista {
+    padding: 0 !important;
+}
+
+.contenedor {
+    width: 100% !important;
+    max-width: none !important;
+}
+
+.cotizador-grid {
+    display: block !important;
+}
+
+.resumen-pedido {
+    display: block !important;
+    position: static !important;
+    background: white !important;
+    color: black !important;
+    border: 1px solid #333;
+    border-radius: 0;
+    padding: 25px;
+    box-shadow: none !important;
+}
+
+.resumen-pedido * {
+    color: black !important;
+}
+
+.resumen-valores > div,
+.detalle-fila {
+    border-bottom: 1px solid #CCCCCC;
+    break-inside: avoid;
+}
+
+.total-pedido {
+    border-top: 2px solid black;
+    background: #F1F1F1 !important;
+}
+
+.nota-cotizacion {
+    margin-top: 25px;
+    font-size: 10pt;
+}
