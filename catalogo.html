@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo y pedidos mayoristas | Conservas Bahía Azul</title>
+
+    <meta name="description" content="Explora las conservas de caballa, jurel y atún de Bahía Azul. Calcula pedidos mayoristas con descuentos por volumen.">
+    <meta name="author" content="Bernal Jhersi">
+    <meta name="theme-color" content="#0B4F6C">
+
+    <link rel="icon" href="img/logo/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/print.css" media="print">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/cotizador.js" defer></script>
+    <script src="js/catalogo.js" defer></script>
+
+</head>
+
+<body>
+
+    <a class="skip-link" href="#contenido">
+        Saltar al contenido
+    </a>
+
+    <div class="topbar">
+        <div class="contenedor topbar-inner">
+            <span>Chimbote, Áncash · Perú</span>
+            <span>Atención a bodegas y distribuidores</span>
+        </div>
+    </div>
+
+    <header class="header">
+
+        <div class="contenedor navegacion">
+
+            <a href="index.html" class="marca">
+                <img src="img/logo/logo.svg"
+                     width="220"
+                     height="62"
+                     alt="Conservas Bahía Azul - Inicio">
+            </a>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    type="button"
+                    aria-label="Abrir menú"
+                    aria-expanded="false"
+                    aria-controls="menu">
+                ☰
+            </button>
+
+            <nav id="menu" class="menu" aria-label="Navegación principal">
+
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="catalogo.html" aria-current="page">Catálogo</a>
+                <a href="galeria.html">Galería</a>
+                <a href="testimonios.html">Testimonios</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contacto.html" class="btn btn-primary">Contacto</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main id="contenido">
+
+        <section class="page-hero">
+
+            <div class="contenedor">
+
+                <span class="etiqueta">
+                    NUESTROS PRODUCTOS
+                </span>
+
+                <h1>Catálogo de conservas</h1>
+
+                <p>
+                    Descubre nuestras presentaciones de caballa,
+                    jurel y atún para familias y distribuidores.
+                </p>
+
+                <a href="#mayorista" class="btn btn-gold">
+                    Cotizar pedido mayorista
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="seccion">
+
+            <div class="contenedor">
+
+                <div class="section-heading">
+
+                    <span class="subtitulo">CATÁLOGO COMERCIAL</span>
+
+                    <h2>Encuentra tu producto ideal</h2>
+
+                </div>
+
+                <div class="filtros">
+
+                    <div class="campo">
+
+                        <label for="buscar">
+                            Buscar producto
+                        </label>
+
+                        <input type="search"
+                               id="buscar"
+                               placeholder="Ejemplo: atún">
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="filtro-categoria">
+                            Línea de producto
+                        </label>
+
+                        <select id="filtro-categoria">
+
+                            <option value="todos">Todas las líneas</option>
+                            <option value="aceite">En aceite</option>
+                            <option value="salsa">En salsa</option>
+                            <option value="familiar">Familiar</option>
+                            <option value="mayorista">Mayorista</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="filtro-presentacion">
+                            Presentación
+                        </label>
+
+                        <select id="filtro-presentacion">
+
+                            <option value="todos">Todas</option>
+                            <option value="170g">170 gramos</option>
+                            <option value="400g">400 gramos</option>
+
+                        </select>
+
+                    </div>
+
+                    <button id="limpiar-filtros"
+                            class="btn btn-secondary"
+                            type="button">
+                        Limpiar filtros
+                    </button>
+
+                </div>
+
+                <p id="estado-catalogo"
+                   class="estado-catalogo"
+                   role="status">
+                    Cargando productos...
+                </p>
+
+                <div id="productos"
+                     class="productos-grid">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="mayorista" class="seccion mayorista-section">
+
+            <div class="contenedor">
+
+                <div class="section-heading">
+
+                    <span class="subtitulo">PARA TU NEGOCIO</span>
+
+                    <h2>Calculadora de pedido mayorista</h2>
+
+                    <p>
+                        Selecciona las cajas que necesitas y
+                        calcula el importe de tu pedido.
+                    </p>
+
+                </div>
+
+                <div class="descuentos-grid">
+
+                    <article class="descuento-card">
+                        <span>Compra regular</span>
+                        <strong>0 %</strong>
+                        <p>De 1 a 9 cajas</p>
+                    </article>
+
+                    <article class="descuento-card">
+                        <span>Descuento por volumen</span>
+                        <strong>5 %</strong>
+                        <p>De 10 a 24 cajas</p>
+                    </article>
+
+                    <article class="descuento-card destacado">
+                        <span>Mayor ahorro</span>
+                        <strong>8 %</strong>
+                        <p>Desde 25 cajas</p>
+                    </article>
+
+                </div>
+
+                <div class="cotizador-grid">
+
+                    <div class="panel-pedido">
+
+                        <h3>Selecciona tus productos</h3>
+
+                        <p>Indica la cantidad de cajas.</p>
+
+                        <div id="lista-mayorista"></div>
+
+                        <p id="error-pedido"
+                           class="mensaje-error"
+                           role="status"></p>
+
+                        <button type="button"
+                                id="limpiar-pedido"
+                                class="btn btn-secondary">
+                            Limpiar pedido
+                        </button>
+
+                    </div>
+
+                    <article id="cotizacion" class="resumen-pedido">
+
+                        <h3>Resumen de cotización</h3>
+
+                        <p class="cotizacion-marca">
+                            Conservas Bahía Azul
+                        </p>
+
+                        <p>Pedido referencial · Precios en soles</p>
+
+                        <div id="detalle-pedido"></div>
+
+                        <dl class="resumen-valores">
+
+                            <div>
+                                <dt>Total de cajas</dt>
+                                <dd id="total-cajas">0</dd>
+                            </div>
+
+                            <div>
+                                <dt>Total de latas</dt>
+                                <dd id="total-unidades">0</dd>
+                            </div>
+
+                            <div>
+                                <dt>Subtotal</dt>
+                                <dd id="subtotal">S/ 0.00</dd>
+                            </div>
+
+                            <div class="descuento-fila">
+                                <dt id="descuento-label">Descuento (0 %)</dt>
+                                <dd id="descuento">S/ 0.00</dd>
+                            </div>
+
+                            <div>
+                                <dt>Base imponible</dt>
+                                <dd id="base-imponible">S/ 0.00</dd>
+                            </div>
+
+                            <div>
+                                <dt>IGV (18 %)</dt>
+                                <dd id="igv">S/ 0.00</dd>
+                            </div>
+
+                        </dl>
+
+                        <div class="total-pedido">
+
+                            <span>TOTAL ESTIMADO</span>
+
+                            <strong id="total">
+                                S/ 0.00
+                            </strong>
+
+                        </div>
+
+                        <p id="estado-total"
+                           class="sr-only"
+                           role="status"></p>
+
+                        <div class="acciones-cotizacion">
+
+                            <button type="button"
+                                    class="btn btn-primary"
+                                    id="imprimir-pedido"
+                                    disabled>
+
+                                Imprimir cotización
+
+                            </button>
+
+                            <a href="contacto.html"
+                               class="btn btn-gold">
+
+                                Solicitar información
+
+                            </a>
+
+                        </div>
+
+                        <p class="nota-cotizacion">
+                            Simulación académica.
+                            No constituye una factura ni
+                            confirma una compra real.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="contenedor footer-grid">
+
+            <div>
+                <h2>Conservas Bahía Azul</h2>
+                <p>Del mar peruano a tu mesa.</p>
+                <p>Chimbote, Áncash, Perú.</p>
+            </div>
+
+            <div>
+                <h2>Explora</h2>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="galeria.html">Galería</a>
+                <a href="testimonios.html">Testimonios</a>
+            </div>
+
+            <div>
+                <h2>Atención al cliente</h2>
+                <a href="faq.html">Preguntas frecuentes</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+
+        </div>
+
+        <div class="contenedor footer-bottom">
+
+            <p>© 2026 Conservas Bahía Azul.</p>
+
+            <p>Proyecto académico ficticio · Bernal Jhersi</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
